@@ -1,4 +1,4 @@
-Girlify – Style Meets Convenience
+# Girlify – Style Meets Convenience
 
 Girlify is a full-featured e-commerce fashion platform designed to provide a smooth and enjoyable online shopping experience. The platform allows users to browse, select, and purchase fashion products with ease.
 
