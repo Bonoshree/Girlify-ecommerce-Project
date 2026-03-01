@@ -4,6 +4,7 @@ Girlify is a full-featured e-commerce fashion platform designed to provide a smo
 
 🌐 Live Website: https://girlify.rf.gd/
 
+---
 🚀 Features
 
 Wide range of products: dresses, sarees, shoes, accessories, makeup, and bags
@@ -16,6 +17,7 @@ User accounts with order history & wishlist
 
 Admin dashboard for managing products, categories, orders, banners, and users
 
+---
 🛠️ Technologies Used
 
 HTML
@@ -28,6 +30,7 @@ PHP
 
 MySQL
 
+---
 🎯 Project Goal
 
 The goal of Girlify is to build a secure, scalable, and user-friendly fashion e-commerce platform that combines functionality with a clean and modern design.
