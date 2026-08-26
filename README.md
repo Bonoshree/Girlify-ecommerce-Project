@@ -1,8 +1,13 @@
 # Girlify – Style Meets Convenience
 
 Girlify is a full-featured e-commerce fashion platform designed to provide a smooth and enjoyable online shopping experience. The platform allows users to browse, select, and purchase fashion products with ease.
+## 🎥 Project Demo
 
-🌐 Live Website: https://girlify.rf.gd/
+
+
+https://github.com/user-attachments/assets/da253b01-b524-43c1-b8a7-f5cfc6a38da3
+
+
 
 ---
 🚀 Features
